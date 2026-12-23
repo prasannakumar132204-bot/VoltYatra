@@ -1,0 +1,11 @@
+VoltYatra connector filter correction
+
+Changes:
+- Open Charge Map connection metadata now preserves connector Title, FormalName and numeric ConnectionType ID.
+- Frontend connector matching checks both names and known Open Charge Map connector IDs.
+- The same selected connector filter is applied to map markers, charger list, nearest reachable recommendation and fallback recommendation.
+- Charger cards show FormalName or connector type ID when the display title is missing.
+
+Important:
+- Open Charge Map may omit connector metadata for some directory entries. Such entries cannot be reliably matched to a specific connector and are excluded from specific connector filters; they remain visible under All connectors.
+- Open Charge Map is a charger directory, not guaranteed live connector availability telemetry.
