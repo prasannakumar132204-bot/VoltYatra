@@ -316,3 +316,8 @@ Trip confidence = product over stops of [1 - (1 - p_stop)(1 - p_backup)]
 
 ## Energy Insights
 Open the **Energy Insights** item in the main navigation, or visit `http://localhost:5173/#method`. This workspace contains the segment energy model, AC/passenger sensitivity, published-trip validation, and Bayesian charger reliability calculation.
+
+## System Architecture
+
+![VoltYatra System Architecture](docs/architecture.webp)
+
